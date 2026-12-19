@@ -1,0 +1,6 @@
+name = "Mimi's Police Overhaul"
+version = "0.3.0"
+author = "Mimi"
+description = "Speeding past police earns stars, highway cameras on the map that can fine you, plus an analogue speedometer, a police speed gun and a traffic scanner. F6, or LB + Left, opens its menu."
+library = "libmimi_police.so"
+enabled = false

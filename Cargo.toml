@@ -1,0 +1,21 @@
+# Mimi's Police Overhaul: a native Linux mod for PengVIn (ABI v1), rebuilt in Rust from
+# https://github.com/Mimiasfff/Mimis-police-overhall.
+# Build: cargo build --release   (the library is target/release/libmimi_police.so)
+[package]
+name = "mimi-police"
+version = "0.3.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+name = "mimi_police"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+pengvin-mod = { git = "https://git.gtahub.st/pengvin-community/pengvin-community-mods.git" }
+
+[profile.release]
+debug = 1
+
+[workspace]
